@@ -13,8 +13,8 @@ jobs:
     steps:
       - name: Fetch the public portfolio release
         env:
-          RELEASE_URL: https://vjuxwtnfpkbcfcllhpwxpqip7q.srv.us/assets/filipp-3d-pages-eec3584db8987aa8.tar.gz
-          RELEASE_SHA256: eec3584db8987aa83eed27f4615bc66148a0f69b33a5de753ea7ccc67581fbc9
+          RELEASE_URL: https://vjuxwtnfpkbcfcllhpwxpqip7q.srv.us/assets/filipp-3d-pages-8470b83f2703be59.tar.gz
+          RELEASE_SHA256: 8470b83f2703be59e679b33336fd368834f0c46c838e8e07378d9a46870e6721
         run: |
           curl --fail --location --retry 3 --max-time 90 --output release.tar.gz "$RELEASE_URL"
           echo "$RELEASE_SHA256  release.tar.gz" | sha256sum --check
